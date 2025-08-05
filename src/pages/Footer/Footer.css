@@ -1,0 +1,81 @@
+/* 
+.language-selector {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    width: 120px;
+}
+select {
+    border: none;
+    padding: 5px;
+    font-size: 16px;
+    border-radius: 3px;
+    color: rgba(36, 39, 44, .7);
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 15px;
+    position: relative;
+    text-decoration-line: underline;
+}
+.form-control{
+    border-radius: 18px;
+} */
+
+/* src/Navbar.css */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .navbar-brand .brand-icon {
+    width: 120px;
+  }
+  
+  .navbar-search {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-search .dropdown {
+    padding: 5px;
+    margin-right: 10px;
+  }
+  
+  .navbar-search .search-box {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .navbar-search .search-btn {
+    padding: 5px 10px;
+    margin-left: 5px;
+    border: none;
+    background-color: #ff5722;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .navbar-icons {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-icons .shortlisted-btn, .navbar-icons .login-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 20px;
+    font-size: 16px;
+  }
+  
+  .navbar-icons .shortlisted-btn .fa-heart, .navbar-icons .search-btn .fa-search {
+    font-size: 20px;
+  }
+  
